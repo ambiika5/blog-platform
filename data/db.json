@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "usr_y74v4ubo0",
+      "username": "alice",
+      "email": "user1780117727008@example.com",
+      "passwordHash": "$2a$10$GCFq7bwqNsbAH9FYLmWH3ON3v5tpenq0KhuY/ol6mZNQ37l0h9r3K",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=alice",
+      "createdAt": "2026-05-30T05:08:47.290Z"
+    },
+    {
+      "id": "usr_t916jtev2",
+      "username": "ana",
+      "email": "ana@gmail.com",
+      "passwordHash": "$2a$10$txG/sfPUPnpJ/LHuLXrJdeY3GdBc8nI5cJgp99JPQz/LkWOEtvXZa",
+      "avatarUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=ana",
+      "createdAt": "2026-05-30T05:28:21.207Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post_cyx0a3e35",
+      "title": "first post",
+      "content": "i just created this website",
+      "excerpt": "i just created this website",
+      "coverImage": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800&auto=format&fit=crop&q=60",
+      "tags": [
+        "tech life"
+      ],
+      "authorId": "usr_t916jtev2",
+      "createdAt": "2026-05-30T05:28:45.759Z",
+      "updatedAt": "2026-05-30T05:29:36.857Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "cmt_r3jexl7cw",
+      "postId": "post_cyx0a3e35",
+      "authorId": "usr_t916jtev2",
+      "content": "amazing isnt it",
+      "createdAt": "2026-05-30T05:29:57.316Z"
+    }
+  ]
+}

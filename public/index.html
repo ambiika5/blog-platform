@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScribeMind — Premium Blogging Experience</title>
+  <!-- Google Fonts: Inter & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Lucide Icons (via CDN for clean vector iconography) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <!-- Particle Background decoration -->
+  <div class="glow-bg"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#feed" class="logo">
+        <span class="logo-icon"><i data-lucide="edit-3"></i></span>
+        <span class="logo-text">Scribe<span>Mind</span></span>
+      </a>
+      
+      <nav class="nav-links" id="nav-links">
+        <!-- Links dynamically generated in app.js based on auth state -->
+      </nav>
+
+      <div class="nav-auth" id="nav-auth">
+        <!-- Auth actions dynamically generated -->
+      </div>
+    </div>
+  </header>
+
+  <!-- Main View Area -->
+  <main class="main-content">
+    <div id="app" class="fade-in">
+      <!-- Content injected by app.js depending on current route -->
+      <div class="loader-container">
+        <div class="loader"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2026 ScribeMind. Crafted with passion.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
